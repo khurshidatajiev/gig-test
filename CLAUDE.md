@@ -1,0 +1,1 @@
+/Users/bonus/Works/settenlab/gig-test/gig-theme/AGENTS.md
